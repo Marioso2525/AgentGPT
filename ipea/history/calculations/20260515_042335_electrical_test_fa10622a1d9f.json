@@ -1,0 +1,14 @@
+{
+  "id": "fa10622a1d9f",
+  "timestamp": "2026-05-15T04:23:35.476652",
+  "discipline": "electrical",
+  "calc_type": "test",
+  "project": "TEST",
+  "norm": "NOM",
+  "inputs": {
+    "v": 220
+  },
+  "outputs": {
+    "ok": true
+  }
+}
